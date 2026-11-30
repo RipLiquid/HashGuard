@@ -58,12 +58,12 @@ A cryptographic hash acts as a digital fingerprint. Even a small change to a fil
 
 ## Detection States
 
-| Status     | Description                                     |
-| ---------- | ----------------------------------------------- |
-| `OK`       | File exists and its hash has not changed        |
-| `MODIFIED` | File exists but its SHA-256 hash has changed    |
-| `NEW`      | File was not present in the saved baseline      |
-| `DELETED`  | File existed in the baseline but is now missing |
+| Output | Meaning |
+|---|---|
+| `OK` | Same path and SHA-256 hash as the baseline |
+| `MODIFIED` | Same path, different hash |
+| `NEW` | Path exists only in the current scan |
+| `DELETED` | Path exists only in the baseline |
 
 ## Example
 
