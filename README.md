@@ -2,25 +2,7 @@
 
 [![CI](https://github.com/RipLiquid/HashGuard/actions/workflows/ci.yml/badge.svg)](https://github.com/RipLiquid/HashGuard/actions/workflows/ci.yml)
 
-HashGuard is a lightweight Python file integrity monitoring tool that uses SHA-256 cryptographic hashing to detect unexpected or unauthorized changes to files.
-
-The application creates a trusted baseline of file hashes and compares future scans against that baseline to identify modified, newly created, deleted, and unchanged files.
-
-## Features
-
-* Generate SHA-256 hashes for files
-* Recursively scan directories
-* Create a trusted file integrity baseline
-* Detect modified files
-* Detect newly created files
-* Detect deleted files
-* Identify unchanged files
-* Display scan summaries
-* Handle missing baseline files
-* Automated unit testing
-* GitHub Actions continuous integration
-* Test across multiple Python versions
-* Uses only the Python Standard Library
+HashGuard records SHA-256 hashes for a directory in a JSON baseline. Scan the same directory later to see which files are unchanged, modified, new, or deleted. It uses the Python standard library.
 
 ## How It Works
 
