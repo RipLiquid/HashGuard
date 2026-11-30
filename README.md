@@ -182,56 +182,11 @@ Select:
 
 HashGuard compares the current file hashes against the trusted baseline and reports any changes.
 
-## Running Tests
+## Testing and CI
 
-HashGuard includes automated unit tests built with Python's `unittest` framework.
+Run `python -m unittest discover -s tests -v` from the repository root. The suite covers hashing, directory scans, saving and loading the baseline, and the four detection states.
 
-From the project root, run:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
-Expected output:
-
-```text
-test_calculate_hash ... ok
-test_integrity_detection ... ok
-test_save_and_load_baseline ... ok
-test_scan_directory ... ok
-
-----------------------------------------------------------------------
-Ran 4 tests
-
-OK
-```
-
-The test suite verifies:
-
-* SHA-256 hash generation
-* Directory scanning
-* Baseline saving and loading
-* Modified file detection
-* New file detection
-* Deleted file detection
-* Unchanged file detection
-
-## Continuous Integration
-
-HashGuard uses GitHub Actions for automated continuous integration.
-
-The CI workflow runs automatically when:
-
-* Code is pushed to `main`
-* A pull request targets `main`
-
-Tests are executed on:
-
-* Python 3.11
-* Python 3.12
-* Python 3.13
-
-This ensures changes are automatically validated across multiple Python versions before being integrated into the project.
+[GitHub Actions](.github/workflows/ci.yml) runs the suite on Python 3.11, 3.12, and 3.13 for pushes and pull requests targeting `main`.
 
 ## Security Concepts Demonstrated
 
