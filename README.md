@@ -87,9 +87,7 @@ HashGuard/
 
 ## Requirements
 
-* Python 3.11 or newer
-
-HashGuard has no third-party dependencies and uses only modules included with the Python Standard Library.
+Use Python **3.11 or newer**. HashGuard needs only the standard library. Run [integrity_checker.py](src/integrity_checker.py) from `src/` so its relative paths point to `test_files/` and `baseline.json` in the repository root.
 
 ## Usage
 
