@@ -64,26 +64,10 @@ Edit `../test_files/sample.txt`, then run `python integrity_checker.py` again fr
 
 ## Project Structure
 
-```text
-HashGuard/
-|
-├── .github/
-│   └── workflows/
-│       └── ci.yml
-|
-├── src/
-│   └── integrity_checker.py
-|
-├── tests/
-│   └── test_integrity_checker.py
-|
-├── test_files/
-│   └── sample.txt
-|
-├── .gitignore
-├── README.md
-└── requirements.txt
-```
+- [src/integrity_checker.py](src/integrity_checker.py) is the CLI and scan logic.
+- [test_files/](test_files/) is the sample directory to monitor.
+- `baseline.json` is generated in the repository root when you create a baseline.
+- [tests/](tests/) covers hashing and change detection.
 
 ## Requirements
 
