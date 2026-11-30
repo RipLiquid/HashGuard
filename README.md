@@ -67,23 +67,17 @@ A cryptographic hash acts as a digital fingerprint. Even a small change to a fil
 
 ## Example
 
-After creating a baseline, files can be modified, added, or deleted.
+From the repository root, run the checker and choose `1` to save a baseline for `test_files/`.
 
-A subsequent integrity scan may produce:
+```bash
+cd src
+python integrity_checker.py
+```
+
+Edit `../test_files/sample.txt`, then run `python integrity_checker.py` again from `src/` and choose `2`.
 
 ```text
-=== INTEGRITY SCAN ===
-
-[MODIFIED] config.txt
-[NEW] newfile.txt
-[OK] test.txt
-[DELETED] notes.txt
-
-=== SCAN SUMMARY ===
-Unchanged: 1
-Modified:  1
-New:       1
-Deleted:   1
+[MODIFIED] sample.txt
 ```
 
 ## Project Structure
